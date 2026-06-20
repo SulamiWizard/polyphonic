@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "polyphonic-cli",
+    "polyphonic"
+]
+resolver = "3"
+
+# [patch.crates-io]
+# librespot-core = { path = "patches/librespot-core" }

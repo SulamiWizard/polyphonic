@@ -1,0 +1,15 @@
+[package]
+name = "polyphonic"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+reqwest = { version = "0.13.4", features = ["json"] }
+serde = { version = "1.0.150", features = ["derive"] }
+serde_json = "1.0.150"
+tokio = { version = "1.52.3", features = ["full"] }
+async-trait = "0.1.89"
+thiserror = "2.0.18"
+futures = "0.3.32"
+md5 = "0.8.0"
+rand = "0.10.1"
